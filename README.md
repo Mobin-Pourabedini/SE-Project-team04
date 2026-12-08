@@ -7,7 +7,7 @@ Course: Software Engineering — Dr. Mehran Rivadeh
 | مبین پورعابدینی | 401110556 | @Mobin-Pourabedini |
 | یاشار پیمایی | 401100325 | @yasharp83 |
 
-Team number: _TBD_
+Team number: **04** — دامنه: درمانگاه (نوبت‌دهی درمانگاه دانشگاه) — تیم جفت: 03
 
 ## Phases
 - [`phase1/`](phase1/) — Process (chapters 1–7)
