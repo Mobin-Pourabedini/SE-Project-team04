@@ -4,9 +4,11 @@ US-01,security,transcripts/security.md,15
 US-01,security,transcripts/security.md,21
 US-02,customer,transcripts/customer.md,16
 US-02,doctor,transcripts/doctor.md,9
+US-02,doctor,transcripts/doctor.md,17
 US-02,doctor,transcripts/doctor.md,20
 US-03,customer,transcripts/customer.md,16
 US-03,customer,transcripts/customer.md,21
+US-03,doctor,transcripts/doctor.md,17
 US-04,customer,transcripts/customer.md,16
 US-04,customer,transcripts/customer.md,25
 US-05,customer,transcripts/customer.md,14
@@ -29,11 +31,13 @@ US-09,security,transcripts/security.md,19
 US-10,security,transcripts/security.md,17
 US-10,security,transcripts/security.md,21
 US-10,security,transcripts/security.md,23
+US-10,security,transcripts/security.md,28
 US-11,card,../phase1/scenario-card.md,9
 US-11,customer,transcripts/customer.md,8
 US-11,customer,transcripts/customer.md,10
 NFR-01,doctor,transcripts/doctor.md,7
 NFR-01,doctor,transcripts/doctor.md,24
+NFR-01,security,transcripts/security.md,21
 NFR-02,customer,transcripts/customer.md,14
 NFR-02,customer,transcripts/customer.md,25
 NFR-03,customer,transcripts/customer.md,8
